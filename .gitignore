@@ -26,3 +26,6 @@ dist-ssr
 
 # Astro (tipos generados)
 .astro
+
+# Material comercial local
+marketing/
